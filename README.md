@@ -29,7 +29,7 @@ Transforms raw data into analytics-ready tables for actionable insights on sales
 ---
 
 ## **Key SQL Techniques**
-
+* Filters (`WHERE`,`HAVING`,`GROUPBY`,'TOP')
 * Joins (`INNER`, `LEFT`, `RIGHT`)  
 * Aggregations (`SUM`, `COUNT`, `AVG`)  
 * Window Functions (`ROW_NUMBER`, `RANK`)  
