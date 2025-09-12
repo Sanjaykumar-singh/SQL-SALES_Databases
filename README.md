@@ -51,8 +51,8 @@ Transforms raw data into analytics-ready tables for actionable insights on sales
 
 ## **Technologies**
 
-* **SQL:** MySQL / PostgreSQL / SQL Server  
-* **Visualization (optional):** Power BI / Tableau  
+* **SQL:** MySQL / SQL Server  
+* **Visualization (optional):** Power BI 
 
 ---
 
